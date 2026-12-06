@@ -1,0 +1,36 @@
+/* "Hubungkan ke agent" page. Builds on admin.css tokens; scoped with the agt- prefix. */
+.adm .agt-gap{margin-top:16px}
+.adm .card.agt-gap+.card{margin-top:16px}
+.adm .agt-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.adm .agt-small{font-size:13px}
+.adm .agt-kv{display:grid;gap:16px;margin-top:12px}
+.adm .agt-k{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+.adm .agt-url{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 6px 6px 12px;margin-bottom:4px}
+.adm .agt-url>code,.adm .agt-url>a{flex:1 1 220px;min-width:0;overflow-wrap:anywhere;font-size:14px}
+.adm .agt-secret{font-weight:600}
+.adm .agt-copy{min-height:44px}
+.adm .agt-tap{min-height:44px}
+.adm .btn:focus-visible,.adm .agt-tabs button:focus-visible,.adm .agt-panel:focus-visible,.adm pre.code:focus-visible,.adm .agt-more summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* tabs */
+.adm .agt-tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);margin:14px 0 0;overflow-x:auto}
+.adm .agt-tabs button{all:unset;cursor:pointer;min-height:44px;padding:0 18px;display:inline-flex;align-items:center;font-weight:600;border-radius:10px 10px 0 0;border:1px solid transparent;border-bottom:0;color:var(--soft)}
+.adm .agt-tabs button:hover{color:var(--ink);background:#fbf4dd}
+.adm .agt-tabs button[aria-selected=true]{color:var(--ink);background:var(--paper);border-color:var(--line);margin-bottom:-1px;box-shadow:inset 0 3px 0 var(--accent)}
+.adm .agt-panel{padding:16px 2px 4px}
+.adm .agt-panel>p:first-child{margin-top:0}
+/* guide sections */
+.adm .agt-sec{border-top:1px dashed var(--line);padding-top:14px;margin-top:16px}
+.adm .agt-sec h3{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.adm .agt-sec h3 .pill{font-family:var(--font-body);text-transform:none;letter-spacing:0;font-weight:600}
+.adm .agt-steps{padding-left:22px;display:grid;gap:10px;margin:8px 0 12px}
+.adm .agt-steps ul{padding-left:18px;display:grid;gap:6px;margin:6px 0 0}
+.adm .agt-warn{background:#f8e8c4;border:1px solid #ecd296;border-radius:10px;padding:10px 12px;font-size:14px;margin:8px 0}
+.adm .agt-more{margin:10px 0;border:1px solid var(--line);border-radius:10px;background:#fff;padding:0 12px}
+.adm .agt-more summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+.adm .agt-more[open]{padding-bottom:10px}
+/* snippets */
+.adm .agt-snip{margin:8px 0;max-width:100%}
+.adm .agt-snip-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px;font-size:12.5px}
+.adm .agt-snip pre.code{margin:0;white-space:pre;max-width:100%}
+.adm .agt-scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){.adm .agt-tabs button,.adm .btn{transition:none}}

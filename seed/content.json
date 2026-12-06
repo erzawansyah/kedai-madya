@@ -1,0 +1,1394 @@
+{
+ "media": [
+  {
+   "id": "seed-halaman",
+   "file": "halaman.webp",
+   "alt": "Halaman Madya: rak pot sukulen, jalan kerikil, kursi dan sofa toska, pintu lipat merah muda",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-teras",
+   "file": "teras.webp",
+   "alt": "Sore di halaman: kursi besi biru dan rak tanaman",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-sore",
+   "file": "sore.webp",
+   "alt": "Dua pengunjung di kursi toska, cahaya sore di dinding",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-garasi",
+   "file": "garasi.webp",
+   "alt": "Dari dalam: rak buku di atas pintu, halaman dan jalan di luar",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-ruang",
+   "file": "ruang.webp",
+   "alt": "Ruang dalam dengan rak buku dan meja kayu",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-kopi",
+   "file": "kopi.webp",
+   "alt": "Kopi susu di cangkir ayam jago",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-jahe",
+   "file": "jahe.webp",
+   "alt": "Ginasthel jahe dalam cangkir enamel",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-diskusi",
+   "file": "diskusi.webp",
+   "alt": "Diskusi warga di meja panjang malam hari",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-papan",
+   "file": "papan.webp",
+   "alt": "Toples kerupuk dan papan menu hari ini",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-menu",
+   "file": "menu.webp",
+   "alt": "Kartu menu Kedai Madya",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-tanaman",
+   "file": "tanaman.webp",
+   "alt": "Lidah mertua dan bunga kuning di halaman",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-tiang",
+   "file": "tiang.webp",
+   "alt": "Papan bulat Kedai Madya di tiang",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-logo",
+   "file": "logo.png",
+   "alt": "Logo Kedai Madya",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-mug",
+   "file": "mug.png",
+   "alt": "Ikon cangkir Kedai Madya",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-arabica-main",
+   "file": "prod_arabica_main.webp",
+   "alt": "Kemasan Kopi Arabica Gunung Arjuno 500 gr",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-arabica-t0",
+   "file": "prod_arabica_t0.webp",
+   "alt": "Kopi Arabica Gunung Arjuno, foto 2",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-arabica-t1",
+   "file": "prod_arabica_t1.webp",
+   "alt": "Kopi Arabica Gunung Arjuno, foto 3",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-arabica-t2",
+   "file": "prod_arabica_t2.webp",
+   "alt": "Kopi Arabica Gunung Arjuno, foto 4",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-arabica-t3",
+   "file": "prod_arabica_t3.webp",
+   "alt": "Kopi Arabica Gunung Arjuno, foto 5",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-arabica",
+   "file": "prod_arabica.webp",
+   "alt": "Kemasan Kopi Arabica Gunung Arjuno 500 gr dari Madya Coffee House",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-robusta-main",
+   "file": "prod_robusta_main.webp",
+   "alt": "Kemasan Kopi Robusta Gunung Arjuno 1 kg",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-robusta-t0",
+   "file": "prod_robusta_t0.webp",
+   "alt": "Kopi Robusta Gunung Arjuno, foto 2",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-robusta-t1",
+   "file": "prod_robusta_t1.webp",
+   "alt": "Kopi Robusta Gunung Arjuno, foto 3",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-robusta-t2",
+   "file": "prod_robusta_t2.webp",
+   "alt": "Kopi Robusta Gunung Arjuno, foto 4",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-robusta-t3",
+   "file": "prod_robusta_t3.webp",
+   "alt": "Kopi Robusta Gunung Arjuno, foto 5",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-robusta",
+   "file": "prod_robusta.webp",
+   "alt": "Kemasan Kopi Robusta Gunung Arjuno 1 kg dari Madya Coffee House",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-blend-main",
+   "file": "prod_blend_main.webp",
+   "alt": "Kemasan Kopi Houseblend 50:50 1 kg",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-blend-t0",
+   "file": "prod_blend_t0.webp",
+   "alt": "Kopi Houseblend 50:50, foto 2",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-blend-t1",
+   "file": "prod_blend_t1.webp",
+   "alt": "Kopi Houseblend 50:50, foto 3",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-blend-t2",
+   "file": "prod_blend_t2.webp",
+   "alt": "Kopi Houseblend 50:50, foto 4",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-blend-t3",
+   "file": "prod_blend_t3.webp",
+   "alt": "Kopi Houseblend 50:50, foto 5",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-prod-blend",
+   "file": "prod_blend.webp",
+   "alt": "Kemasan Kopi Houseblend 50:50 1 kg dari Madya Coffee House",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-blog-nanggung",
+   "file": "blog_nanggung.webp",
+   "alt": "Ilustrasi: kedai beratap seng di tepi sawah berlatar Gunung Arjuno, terhubung garis ke petani, pedagang gerobak, dan warga membawa buku",
+   "aiGenerated": true,
+   "credit": "Ilustrasi AI (Gemini)"
+  },
+  {
+   "id": "seed-blog-belanja",
+   "file": "blog_belanja.webp",
+   "alt": "Ilustrasi: pengendara motor membawa kantong kerupuk di jalan berbukit, melewati penjemuran kerupuk dan toples bertutup merah, kuning, biru",
+   "aiGenerated": true,
+   "credit": "Ilustrasi AI (Gemini)"
+  },
+  {
+   "id": "seed-blog-petani",
+   "file": "blog_petani.webp",
+   "alt": "Ilustrasi: keranjang jahe, wedang jahe, kantong dan karung kopi, dengan petani berjalan menuju lereng gunung",
+   "aiGenerated": true,
+   "credit": "Ilustrasi AI (Gemini)"
+  },
+  {
+   "id": "seed-blog-sampul",
+   "file": "blog_sampul.webp",
+   "alt": "Ilustrasi: tangan menyampul buku dengan plastik bening di atas cutting mat hijau, ditemani penggaris, cutter, dan segelas kopi",
+   "aiGenerated": true,
+   "credit": "Ilustrasi AI (Gemini)"
+  },
+  {
+   "id": "seed-blog-rak",
+   "file": "blog_rak.webp",
+   "alt": "Ilustrasi: rak buku kayu panjang di dinding abu-biru, seseorang mengangkat tangan mengambil buku, tangga lipat di sampingnya",
+   "aiGenerated": true,
+   "credit": "Ilustrasi AI (Gemini)"
+  },
+  {
+   "id": "seed-blog-remi",
+   "file": "blog_remi.webp",
+   "alt": "Ilustrasi: kartu remi, dua gelas kopi, dan ponsel berisi permainan kartu di meja kayu di bawah lampu malam",
+   "aiGenerated": true,
+   "credit": "Ilustrasi AI (Gemini)"
+  },
+  {
+   "id": "seed-buku-0",
+   "file": "buku_0.webp",
+   "alt": "Sampul buku 3G: Gading-Gading Ganesha",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-1",
+   "file": "buku_1.webp",
+   "alt": "Sampul buku 40 Days in Europe",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-2",
+   "file": "buku_2.webp",
+   "alt": "Sampul buku 50 Mitos Keliru dalam Psikologi",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-3",
+   "file": "buku_3.webp",
+   "alt": "Sampul buku Adu Jotos Lone Ranger dan Tonto di Surga",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-4",
+   "file": "buku_4.webp",
+   "alt": "Sampul buku Aku dan Surabaya dan Nakamura",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-5",
+   "file": "buku_5.webp",
+   "alt": "Sampul buku Al-Qur'an, Realitas Sosial dan Limbo Sejarah",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-6",
+   "file": "buku_6.webp",
+   "alt": "Sampul buku Aleph",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-7",
+   "file": "buku_7.webp",
+   "alt": "Sampul buku Anak Semua Bangsa",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-8",
+   "file": "buku_8.webp",
+   "alt": "Sampul buku Anatomi dan Fisiologi untuk Paramedis",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-9",
+   "file": "buku_9.webp",
+   "alt": "Sampul buku Antara Anak Dewa dan Anak Monyet",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-10",
+   "file": "buku_10.webp",
+   "alt": "Sampul buku Arena Produksi Kultural",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-11",
+   "file": "buku_11.webp",
+   "alt": "Sampul buku Arketipe",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-12",
+   "file": "buku_12.webp",
+   "alt": "Sampul buku Arus Balik",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-13",
+   "file": "buku_13.webp",
+   "alt": "Sampul buku Bagaimana Menulis Biografi",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-14",
+   "file": "buku_14.webp",
+   "alt": "Sampul buku Bagaimana Saya Menulis",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-15",
+   "file": "buku_15.webp",
+   "alt": "Sampul buku Belajar kepada Serigala",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-16",
+   "file": "buku_16.webp",
+   "alt": "Sampul buku Brain-Based Parenting",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-17",
+   "file": "buku_17.webp",
+   "alt": "Sampul buku Brida",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-18",
+   "file": "buku_18.webp",
+   "alt": "Sampul buku Budaya Gotong Royong dan Masa Depan Bangsa",
+   "aiGenerated": false,
+   "credit": null
+  },
+  {
+   "id": "seed-buku-19",
+   "file": "buku_19.webp",
+   "alt": "Sampul buku Buku Latihan Tidur",
+   "aiGenerated": false,
+   "credit": null
+  }
+ ],
+ "menuCategories": [
+  {
+   "id": "cat-workaholic",
+   "name": "Workaholic",
+   "description": "kopi tubruk dan hitam",
+   "sort": 0
+  },
+  {
+   "id": "cat-self-rewards",
+   "name": "Self-Rewards",
+   "description": "kopi susu dan coklat",
+   "sort": 1
+  },
+  {
+   "id": "cat-sans",
+   "name": "Sans",
+   "description": "teh dan wedang",
+   "sort": 2
+  },
+  {
+   "id": "cat-pondasi",
+   "name": "Pondasi",
+   "description": "makan biar kuat",
+   "sort": 3
+  },
+  {
+   "id": "cat-mengganjal",
+   "name": "Mengganjal",
+   "description": "camilan",
+   "sort": 4
+  }
+ ],
+ "menuItems": [
+  {
+   "id": "cat-workaholic-0",
+   "categoryId": "cat-workaholic",
+   "name": "Tubruk Robusta",
+   "price": 7000,
+   "tag": null,
+   "available": true,
+   "sort": 0
+  },
+  {
+   "id": "cat-workaholic-1",
+   "categoryId": "cat-workaholic",
+   "name": "Tubruk Robusta Susu",
+   "price": 8000,
+   "tag": null,
+   "available": true,
+   "sort": 1
+  },
+  {
+   "id": "cat-workaholic-2",
+   "categoryId": "cat-workaholic",
+   "name": "Tubruk Arabika",
+   "price": 10000,
+   "tag": null,
+   "available": true,
+   "sort": 2
+  },
+  {
+   "id": "cat-workaholic-3",
+   "categoryId": "cat-workaholic",
+   "name": "Tubruk Arabika Susu",
+   "price": 11000,
+   "tag": null,
+   "available": true,
+   "sort": 3
+  },
+  {
+   "id": "cat-workaholic-4",
+   "categoryId": "cat-workaholic",
+   "name": "Amerikano (Dingin)",
+   "price": 10000,
+   "tag": null,
+   "available": true,
+   "sort": 4
+  },
+  {
+   "id": "cat-workaholic-5",
+   "categoryId": "cat-workaholic",
+   "name": "JOS Joshua",
+   "price": 8000,
+   "tag": null,
+   "available": true,
+   "sort": 5
+  },
+  {
+   "id": "cat-self-rewards-0",
+   "categoryId": "cat-self-rewards",
+   "name": "Coklat Blitar (Panas)",
+   "price": 11000,
+   "tag": null,
+   "available": true,
+   "sort": 0
+  },
+  {
+   "id": "cat-self-rewards-1",
+   "categoryId": "cat-self-rewards",
+   "name": "Coklat Blitar (Dingin)",
+   "price": 12000,
+   "tag": null,
+   "available": true,
+   "sort": 1
+  },
+  {
+   "id": "cat-self-rewards-2",
+   "categoryId": "cat-self-rewards",
+   "name": "Kopi Mentega (Panas)",
+   "price": 12000,
+   "tag": null,
+   "available": true,
+   "sort": 2
+  },
+  {
+   "id": "cat-self-rewards-3",
+   "categoryId": "cat-self-rewards",
+   "name": "Guillermo (Dingin)",
+   "price": 12000,
+   "tag": null,
+   "available": true,
+   "sort": 3
+  },
+  {
+   "id": "cat-self-rewards-4",
+   "categoryId": "cat-self-rewards",
+   "name": "Es Kopi Susu Madya",
+   "price": 13000,
+   "tag": null,
+   "available": true,
+   "sort": 4
+  },
+  {
+   "id": "cat-self-rewards-5",
+   "categoryId": "cat-self-rewards",
+   "name": "Es Kopi Susu Oat",
+   "price": 13000,
+   "tag": null,
+   "available": true,
+   "sort": 5
+  },
+  {
+   "id": "cat-self-rewards-6",
+   "categoryId": "cat-self-rewards",
+   "name": "Es Kopi Susu Madu",
+   "price": 15000,
+   "tag": null,
+   "available": true,
+   "sort": 6
+  },
+  {
+   "id": "cat-sans-0",
+   "categoryId": "cat-sans",
+   "name": "Ginasthel (Legi Panas Kenthel)",
+   "price": 7000,
+   "tag": null,
+   "available": true,
+   "sort": 0
+  },
+  {
+   "id": "cat-sans-1",
+   "categoryId": "cat-sans",
+   "name": "EsGithel (Teh Legi Kenthel)",
+   "price": 8000,
+   "tag": null,
+   "available": true,
+   "sort": 1
+  },
+  {
+   "id": "cat-sans-2",
+   "categoryId": "cat-sans",
+   "name": "Wedang Jahe",
+   "price": 8000,
+   "tag": null,
+   "available": true,
+   "sort": 2
+  },
+  {
+   "id": "cat-sans-3",
+   "categoryId": "cat-sans",
+   "name": "Ginasthel Jahe",
+   "price": 8000,
+   "tag": "Favorit di Madya",
+   "available": true,
+   "sort": 3
+  },
+  {
+   "id": "cat-sans-4",
+   "categoryId": "cat-sans",
+   "name": "Wedang Uwuh Madu",
+   "price": 10000,
+   "tag": null,
+   "available": true,
+   "sort": 4
+  },
+  {
+   "id": "cat-sans-5",
+   "categoryId": "cat-sans",
+   "name": "Bajigur (Panas/Dingin)",
+   "price": 10000,
+   "tag": null,
+   "available": true,
+   "sort": 5
+  },
+  {
+   "id": "cat-sans-6",
+   "categoryId": "cat-sans",
+   "name": "Bandrek (Panas/Dingin)",
+   "price": 10000,
+   "tag": null,
+   "available": true,
+   "sort": 6
+  },
+  {
+   "id": "cat-pondasi-0",
+   "categoryId": "cat-pondasi",
+   "name": "Nasi Kuning (Pagi)",
+   "price": 10000,
+   "tag": null,
+   "available": true,
+   "sort": 0
+  },
+  {
+   "id": "cat-pondasi-1",
+   "categoryId": "cat-pondasi",
+   "name": "Mie Kuah + Telur",
+   "price": 9000,
+   "tag": null,
+   "available": true,
+   "sort": 1
+  },
+  {
+   "id": "cat-pondasi-2",
+   "categoryId": "cat-pondasi",
+   "name": "Mie Goreng Jumbo + Telur",
+   "price": 10000,
+   "tag": null,
+   "available": true,
+   "sort": 2
+  },
+  {
+   "id": "cat-pondasi-3",
+   "categoryId": "cat-pondasi",
+   "name": "Nasi Tahu Telor",
+   "price": 12000,
+   "tag": null,
+   "available": true,
+   "sort": 3
+  },
+  {
+   "id": "cat-pondasi-4",
+   "categoryId": "cat-pondasi",
+   "name": "Nasi Ayam Goreng Laos",
+   "price": 12000,
+   "tag": null,
+   "available": true,
+   "sort": 4
+  },
+  {
+   "id": "cat-pondasi-5",
+   "categoryId": "cat-pondasi",
+   "name": "Nasi Ayam Krispi",
+   "price": 12000,
+   "tag": null,
+   "available": true,
+   "sort": 5
+  },
+  {
+   "id": "cat-mengganjal-0",
+   "categoryId": "cat-mengganjal",
+   "name": "Tempe Mendoan",
+   "price": 10000,
+   "tag": null,
+   "available": true,
+   "sort": 0
+  },
+  {
+   "id": "cat-mengganjal-1",
+   "categoryId": "cat-mengganjal",
+   "name": "Tahu Lada Garam",
+   "price": 10000,
+   "tag": null,
+   "available": true,
+   "sort": 1
+  }
+ ],
+ "products": [
+  {
+   "id": "prod-arabica",
+   "slug": "arabica",
+   "name": "Kopi Arabica Gunung Arjuno",
+   "short": "Arabica",
+   "weight": "500 gr",
+   "roast": "Medium roast (City+)",
+   "badge": "MEDIUM",
+   "price": 130000,
+   "shopeeUrl": "https://shopee.co.id/Kopi-Arabica-Gunung-Arjuno-500gr-Medium-Roast-Natural-Biji-Bubuk-i.217454906.54622247200",
+   "lead": "100% Arabica single origin dari Gunung Arjuno, proses natural, disangrai medium. Karakternya manis alami, aromanya jelas, rasanya seimbang.",
+   "notes": [
+    "Manis alami",
+    "Aroma jelas",
+    "Seimbang"
+   ],
+   "fit": [
+    "Manual brew / V60",
+    "Japanese iced coffee",
+    "Tubruk",
+    "French press"
+   ],
+   "specs": [
+    {
+     "label": "Jenis",
+     "value": "100% Arabica, single origin"
+    },
+    {
+     "label": "Asal",
+     "value": "Gunung Arjuno"
+    },
+    {
+     "label": "Proses",
+     "value": "Natural"
+    },
+    {
+     "label": "Sangrai",
+     "value": "Medium (City+)"
+    },
+    {
+     "label": "Berat",
+     "value": "500 gram"
+    },
+    {
+     "label": "Varian",
+     "value": "Biji utuh atau bubuk"
+    },
+    {
+     "label": "Gilingan default",
+     "value": "Sedang, bila pesan bubuk tanpa catatan"
+    },
+    {
+     "label": "Masa simpan",
+     "value": "12 bulan"
+    }
+   ],
+   "imageIds": [
+    "seed-prod-arabica",
+    "seed-prod-arabica-main",
+    "seed-prod-arabica-t0",
+    "seed-prod-arabica-t1",
+    "seed-prod-arabica-t2",
+    "seed-prod-arabica-t3"
+   ],
+   "published": true,
+   "sort": 0
+  },
+  {
+   "id": "prod-robusta",
+   "slug": "robusta",
+   "name": "Kopi Robusta Gunung Arjuno",
+   "short": "Robusta",
+   "weight": "1 kg",
+   "roast": "Dark roast",
+   "badge": "DARK",
+   "price": 150000,
+   "shopeeUrl": "https://shopee.co.id/Kopi-Robusta-Gunung-Arjuno-1kg-Dark-Roast-Natural-Biji-Bubuk-i.217454906.42387089561",
+   "lead": "100% Robusta single origin dari Gunung Arjuno, proses natural, disangrai gelap. Rasanya tebal dan mantap, tetap terasa saat dicampur susu atau gula aren.",
+   "notes": [
+    "Body tebal",
+    "Mantap",
+    "Tahan susu"
+   ],
+   "fit": [
+    "Es kopi susu",
+    "Vietnam drip",
+    "Tubruk"
+   ],
+   "specs": [
+    {
+     "label": "Jenis",
+     "value": "100% Robusta, single origin"
+    },
+    {
+     "label": "Asal",
+     "value": "Gunung Arjuno"
+    },
+    {
+     "label": "Proses",
+     "value": "Natural"
+    },
+    {
+     "label": "Sangrai",
+     "value": "Dark"
+    },
+    {
+     "label": "Berat",
+     "value": "1 kg"
+    },
+    {
+     "label": "Varian",
+     "value": "Biji utuh atau bubuk"
+    },
+    {
+     "label": "Gilingan default",
+     "value": "Halus, bila pesan bubuk tanpa catatan"
+    },
+    {
+     "label": "Masa simpan",
+     "value": "12 bulan"
+    }
+   ],
+   "imageIds": [
+    "seed-prod-robusta",
+    "seed-prod-robusta-main",
+    "seed-prod-robusta-t0",
+    "seed-prod-robusta-t1",
+    "seed-prod-robusta-t2",
+    "seed-prod-robusta-t3"
+   ],
+   "published": true,
+   "sort": 1
+  },
+  {
+   "id": "prod-houseblend",
+   "slug": "houseblend",
+   "name": "Kopi Houseblend 50:50",
+   "short": "Houseblend",
+   "weight": "1 kg",
+   "roast": "Medium dark",
+   "badge": "MEDIUM DARK",
+   "price": 190000,
+   "shopeeUrl": "https://shopee.co.id/Kopi-Houseblend-50-50-1-Kg-Medium-Dark-Cocok-Es-Kopi-Susu-Espresso-Tubruk-Biji-Bubuk-i.217454906.51772433921",
+   "lead": "Campuran 50% Arabica dan 50% Robusta, disangrai medium dark. Aroma Arabica bertemu body tebal Robusta: aftertaste mantap tanpa terlalu pahit dan tidak tenggelam saat dicampur susu.",
+   "notes": [
+    "Harum",
+    "Body tebal",
+    "Tidak terlalu pahit"
+   ],
+   "fit": [
+    "Tubruk",
+    "Es kopi susu",
+    "Latte",
+    "Espresso"
+   ],
+   "specs": [
+    {
+     "label": "Jenis",
+     "value": "50% Arabica, 50% Robusta"
+    },
+    {
+     "label": "Sangrai",
+     "value": "Medium dark"
+    },
+    {
+     "label": "Berat",
+     "value": "1 kg, pouch flat-bottom ber-zipper"
+    },
+    {
+     "label": "Varian",
+     "value": "Biji utuh atau bubuk"
+    },
+    {
+     "label": "Gilingan",
+     "value": "Halus untuk espresso/mokapot, sedang untuk tubruk/V60, kasar untuk French press/cold brew"
+    },
+    {
+     "label": "Gilingan default",
+     "value": "Halus, bila pesan bubuk tanpa catatan"
+    },
+    {
+     "label": "Masa simpan",
+     "value": "6 bulan"
+    }
+   ],
+   "imageIds": [
+    "seed-prod-blend",
+    "seed-prod-blend-main",
+    "seed-prod-blend-t0",
+    "seed-prod-blend-t1",
+    "seed-prod-blend-t2",
+    "seed-prod-blend-t3"
+   ],
+   "published": true,
+   "sort": 2
+  }
+ ],
+ "posts": [
+  {
+   "id": "post-kedai-nanggung",
+   "slug": "kedai-nanggung",
+   "title": "Kedai nanggung yang jadi penghubung",
+   "excerpt": "MekarHub membuat seri video tentang Madya: kedai kecil di Junrejo yang menghubungkan petani, pedagang, dan warga.",
+   "body": "Pada September 2026, MekarHub merilis seri video pendek tentang Kedai Madya. Judul pembukanya menggambarkan kedai ini dengan pas: kedai \"nanggung\" yang justru jadi penghubung.\n\nNanggung karena letaknya. Madya ada di Jl. Raya Tegalgondo, Pendem, Junrejo, Kota Batu, di perbatasan dengan Malang. Akun Madya sendiri menyebutnya \"Batu mepet Mlg\".\n\nPenghubung karena banyak orang bergantung pada kedai ini. Seri MekarHub mengikuti beberapa ceritanya: bahan baku yang dibeli dari usaha yang dilewati dalam perjalanan ke kedai, petani yang menitipkan hasil panen, warga yang menyampul buku secara sukarela, sampai rak buku tinggi yang terinspirasi film Harry Potter.\n\nDi video itu, Fajar Dwi Ariffandhi tampil sebagai pemilik Kedai Madya dan menceritakan langsung bagaimana kedai ini berjalan.",
+   "dateLabel": "18 September 2026",
+   "publishedAt": "2026-09-18",
+   "coverId": "seed-blog-nanggung",
+   "headerPhotoId": "seed-teras",
+   "source": "Seri video MekarHub di Instagram (@mekarhub), September 2026.",
+   "published": true,
+   "featured": true
+  },
+  {
+   "id": "post-belanja-di-jalan",
+   "slug": "belanja-di-jalan",
+   "title": "Belanja di jalan yang dilewati",
+   "excerpt": "Cara Madya menjaga harga tetap miring: bahan baku dibeli dari pabrik dan grosir di sepanjang Karangploso–Batu.",
+   "body": "Harga di Madya terkenal ramah: tubruk robusta mulai Rp7.000. Di bagian pertama seri MekarHub, pemiliknya menjelaskan bagaimana harga itu dijaga.\n\n> \"Kita kan jualnya di harganya yang cukup miring… mau tidak mau kita harus menekan HPP, menekan harga bahan baku, kalau sebisa mungkin tanpa mengurangi kualitas.\"\n>\n> — Fajar Dwi Ariffandhi, pemilik Kedai Madya\n\nCaranya sederhana. Dalam perjalanan dari Karangploso ke Batu, ia sering memperhatikan usaha-usaha kecil di pinggir jalan. Salah satunya pabrik kerupuk. Dari situ, Madya ikut menjual kerupuk.\n\nJadi sekali jalan, ia sekalian membeli kerupuk, ayam, dan barang grosir dari tempat yang dilewati, yang kebetulan harganya juga miring. Kerupuk itu sekarang berjejer di toples bertutup merah, kuning, dan biru di meja kasir.\n\n> \"Dan itu sangat membantu banget buat kita tetap bisa jualan tapi harganya nggak terlalu mahal.\"\n>\n> — Fajar Dwi Ariffandhi",
+   "dateLabel": "21 September 2026",
+   "publishedAt": "2026-09-21",
+   "coverId": "seed-blog-belanja",
+   "headerPhotoId": "seed-papan",
+   "source": "Bagian 1 seri MekarHub, \"Kulak Bahan Baku dari Pedagang yang Dilewati\", 21 September 2026.",
+   "published": true,
+   "featured": false
+  },
+  {
+   "id": "post-titipan-petani",
+   "slug": "titipan-petani",
+   "title": "Jahe dan kopi titipan petani lereng Arjuno",
+   "excerpt": "Petani jahe dan petani kopi dari lereng Arjuno menitipkan hasil panennya di Madya. Begini awal ceritanya.",
+   "body": "Bagian ketiga seri MekarHub bercerita tentang kolaborasi yang tumbuh tanpa direncanakan.\n\nTak lama setelah kedai buka, seorang petani jahe datang dan ingin menitipkan jahenya. Waktu itu Madya bahkan belum punya menu jahe. Akhirnya kedai membeli jahe itu untuk kebutuhan wedang, lalu sebagian dikemas dan dipajang.\n\nTernyata ada yang membeli, dari peserta diskusi sampai bapak-bapak yang membawanya sebagai buah tangan, \"biar kalau ngopinya lama, sama istrinya nggak dimarahi.\"\n\nPemiliknya dulu juga bertani kopi, dan punya banyak teman sesama petani kopi di lereng Arjuno. Mereka datang membawa kopi dalam jumlah tidak sedikit, 20 sampai 50 kilo, dan bertanya apakah boleh berjualan di sini. Madya mendukung semampunya. Para petani mengemas sendiri, menjualnya di kedai, dan Madya membantu membuatkan konten di Instagram.\n\n> \"Padahal itu kita juga gak nyangka… sedari yang awalnya kita cuman wedang aja untuk kebutuhan wedang, terus mereka bisa ngembangin sampai segitunya.\"\n>\n> — Fajar Dwi Ariffandhi",
+   "dateLabel": "23 September 2026",
+   "publishedAt": "2026-09-23",
+   "coverId": "seed-blog-petani",
+   "headerPhotoId": "seed-jahe",
+   "source": "Bagian 3 seri MekarHub, \"Ciptakan Kolaborasi Ekonomi dalam Warung\", 23 September 2026.",
+   "published": true,
+   "featured": false
+  },
+  {
+   "id": "post-menyampul-buku-gratis",
+   "slug": "menyampul-buku-gratis",
+   "title": "Menyampul buku gratis bersama warga Madya",
+   "excerpt": "Seorang warga Madya rutin menyampul buku secara sukarela, untuk koleksi kedai maupun buku yang dibawa pengunjung.",
+   "body": "Di salah satu meja Madya sering terlihat alas potong hijau, gulungan plastik sampul, dan papan kecil bertuliskan \"Menyampul Buku Gratis\".\n\nAkun Instagram Madya memperkenalkan Rifky (@rifkyng), warga Madya yang secara sukarela menyampul buku gratis, baik buku koleksi kedai maupun buku milik warga yang sengaja datang membawanya.\n\nMekarHub menyebut kegiatan ini MBG, singkatan dari Menyampul Buku Gratis. Menurut mereka, kegiatan ini ternyata banyak diminati dan bisa membantu meningkatkan fokus. Seri itu juga ditutup dengan video tips menyampul buku dari Rifky.\n\nKalau punya buku yang ingin disampul, bawa saja ke Madya, pesan kopi, lalu tanyakan ke yang jaga.",
+   "dateLabel": "September 2026",
+   "publishedAt": "2026-09-01",
+   "coverId": "seed-blog-sampul",
+   "headerPhotoId": "seed-ruang",
+   "source": "Caption Instagram @kedaimadya dan Bagian 2 serta Epilog seri MekarHub, September 2026.",
+   "published": true,
+   "featured": false
+  },
+  {
+   "id": "post-rak-buku",
+   "slug": "rak-buku",
+   "title": "Rak buku ala Harry Potter, ambil pakai tangga",
+   "excerpt": "Rak buku Madya membentang di atas pintu masuk. Idenya dari rak-rak tinggi di film Harry Potter.",
+   "body": "Masuk ke Madya, lalu balik badan: di atas pintu, rak kayu panjang di atas siku-siku putih penuh buku. Bagian keempat seri MekarHub menceritakan asal idenya.\n\nMenurut MekarHub, Madya terinspirasi rak buku besar seperti di film Harry Potter: buku ditumpuk dan ditaruh di rak atas, lalu diambil pakai tangga. Pemiliknya mengakui ide itu cukup berisiko, jadi raknya dipasang dan diatur supaya aman.\n\nSekarang ada 167 judul di rak itu, dari Pramoedya Ananta Toer dan Joko Pinurbo sampai Pierre Bourdieu. Semuanya bisa dibaca di tempat. Daftar lengkapnya ada di katalog buku Madya.\n\n[Buka katalog buku](https://katalog-buku-bermadya.lovable.app/)",
+   "dateLabel": "28 September 2026",
+   "publishedAt": "2026-09-28",
+   "coverId": "seed-blog-rak",
+   "headerPhotoId": "seed-garasi",
+   "source": "Bagian 4 seri MekarHub, \"Terinspirasi dari Harry Potter, Ambil Buku Pakai Tangga\", 28 September 2026; katalog buku Kedai Madya.",
+   "published": true,
+   "featured": false
+  },
+  {
+   "id": "post-remi-online",
+   "slug": "remi-online",
+   "title": "Remi Kampung Madya kini bisa dimainkan online",
+   "excerpt": "Remi dengan aturan tongkrongan Madya sekarang punya versi online: latihan, lawan warga kedai, atau main bareng pakai kode meja.",
+   "body": "Main remi sudah jadi bagian dari malam di Madya. Akun Madya menyebutnya gim yang menemani hari-hari warga, dan sekarang aturan tongkrongannya bisa dimainkan online lewat Remi Kampung Madya.\n\nAturan main di Madya beda dari remi yang umum. Karena itu, warga baru bisa latihan satu putaran dulu dengan panduan pelan-pelan.\n\n## Yang bisa dilakukan\n\nMain bareng \"warga kedai\" dengan 2 sampai 6 pemain. Levelnya bisa diatur dari Mudah sampai Suhu, temponya dari santai sampai cepat, dan ada pilihan memakai 2 deck.\n\nMain online: buat meja baru dan bagikan kode lima karakter ke teman, atau cari meja publik. Ada juga mode kompetitif Sprint.\n\n[Main Remi Kampung Madya](https://remi-madya.likrea.biz.id/)",
+   "dateLabel": "2026",
+   "publishedAt": null,
+   "coverId": "seed-blog-remi",
+   "headerPhotoId": "seed-diskusi",
+   "source": "Situs Remi Kampung Madya (remi-madya.likrea.biz.id) dan Instagram @kedaimadya.",
+   "published": true,
+   "featured": false
+  }
+ ],
+ "events": [
+  {
+   "id": "event-0",
+   "dateLabel": "Minggu, 15 Nov 2026, 16.00",
+   "startsAt": "2026-11-15",
+   "title": "Jagalan: \"Siklus yang Kita Jalani, Kebijakan yang Tak Peduli\"",
+   "description": "Jagongan tanggal 8-an dengan tiga pemantik dan satu moderator, di Kedai Madya Batu.",
+   "published": true
+  },
+  {
+   "id": "event-1",
+   "dateLabel": "Sabtu, 31 Okt 2026, 19.00",
+   "startsAt": "2026-10-31",
+   "title": "Panggung Parrhesia vol. 1",
+   "description": "Undangan terbuka untuk siapa pun yang berani \"oversharing\" secara offline: tanpa rima, tanpa metafora, tidak bisa hapus unggahan.",
+   "published": true
+  },
+  {
+   "id": "event-2",
+   "dateLabel": "Oktober 2026",
+   "startsAt": "2026-10-01",
+   "title": "Belajar bahasa Inggris bareng Marina dan Fien",
+   "description": "Ngobrol santai dan berteman, tanpa \"grammar police\".",
+   "published": true
+  },
+  {
+   "id": "event-3",
+   "dateLabel": "September 2026",
+   "startsAt": "2026-09-01",
+   "title": "Women Ngalam Bergerak: \"Yang Tidak Bisa Dihancurkan: Perempuan\"",
+   "description": "Diskusi refleksi September Hitam bersama Kelas Bertumbuh di Malang, Palma, dan Gelap Terang Pustaka Jalanan.",
+   "published": true
+  }
+ ],
+ "gallery": [
+  {
+   "id": "gal-0",
+   "mediaId": "seed-halaman",
+   "caption": "Halaman Madya: rak pot sukulen, jalan kerikil, kursi dan sofa toska, pintu lipat merah muda",
+   "sort": 0
+  },
+  {
+   "id": "gal-1",
+   "mediaId": "seed-teras",
+   "caption": "Sore di halaman: kursi besi biru dan rak tanaman",
+   "sort": 1
+  },
+  {
+   "id": "gal-2",
+   "mediaId": "seed-sore",
+   "caption": "Dua pengunjung di kursi toska, cahaya sore di dinding",
+   "sort": 2
+  },
+  {
+   "id": "gal-3",
+   "mediaId": "seed-garasi",
+   "caption": "Dari dalam: rak buku di atas pintu, halaman dan jalan di luar",
+   "sort": 3
+  },
+  {
+   "id": "gal-4",
+   "mediaId": "seed-ruang",
+   "caption": "Ruang dalam dengan rak buku dan meja kayu",
+   "sort": 4
+  },
+  {
+   "id": "gal-5",
+   "mediaId": "seed-kopi",
+   "caption": "Kopi susu di cangkir ayam jago",
+   "sort": 5
+  },
+  {
+   "id": "gal-6",
+   "mediaId": "seed-jahe",
+   "caption": "Ginasthel jahe dalam cangkir enamel",
+   "sort": 6
+  },
+  {
+   "id": "gal-7",
+   "mediaId": "seed-diskusi",
+   "caption": "Diskusi warga di meja panjang malam hari",
+   "sort": 7
+  },
+  {
+   "id": "gal-8",
+   "mediaId": "seed-papan",
+   "caption": "Toples kerupuk dan papan menu hari ini",
+   "sort": 8
+  },
+  {
+   "id": "gal-9",
+   "mediaId": "seed-menu",
+   "caption": "Kartu menu Kedai Madya",
+   "sort": 9
+  },
+  {
+   "id": "gal-10",
+   "mediaId": "seed-tanaman",
+   "caption": "Lidah mertua dan bunga kuning di halaman",
+   "sort": 10
+  },
+  {
+   "id": "gal-11",
+   "mediaId": "seed-tiang",
+   "caption": "Papan bulat Kedai Madya di tiang",
+   "sort": 11
+  },
+  {
+   "id": "gal-12",
+   "mediaId": "seed-prod-arabica",
+   "caption": "Kopi Arabica Gunung Arjuno",
+   "sort": 12
+  },
+  {
+   "id": "gal-13",
+   "mediaId": "seed-prod-robusta",
+   "caption": "Kopi Robusta Gunung Arjuno",
+   "sort": 13
+  },
+  {
+   "id": "gal-14",
+   "mediaId": "seed-prod-blend",
+   "caption": "Kopi Houseblend 50:50",
+   "sort": 14
+  }
+ ],
+ "reviews": [
+  {
+   "id": "rev-0",
+   "author": "Brdkari bungsu",
+   "rating": 5,
+   "text": "mantepp buat berjemur di pagi hari + ngopss",
+   "dateLabel": "",
+   "source": "Ulasan Google",
+   "sort": 0
+  },
+  {
+   "id": "rev-1",
+   "author": "sakas bestera pradana",
+   "rating": 5,
+   "text": "Rasa legit dan rekomen cocok buat kopag",
+   "dateLabel": "",
+   "source": "Ulasan Google",
+   "sort": 1
+  },
+  {
+   "id": "rev-2",
+   "author": "Mas Lukah",
+   "rating": 5,
+   "text": "Wifi-nya kenceng, menunya punya ciri khas bikin kesan pengen ke sana terus",
+   "dateLabel": "",
+   "source": "Ulasan Google",
+   "sort": 2
+  },
+  {
+   "id": "rev-3",
+   "author": "Rifky Pramadani",
+   "rating": 5,
+   "text": "Es kopi susunya enak oi. Sesuai selera.",
+   "dateLabel": "",
+   "source": "Ulasan Google",
+   "sort": 3
+  },
+  {
+   "id": "rev-4",
+   "author": "Novi Tri Agustin",
+   "rating": 5,
+   "text": "tempat nyaman, makanan minuman enak murah",
+   "dateLabel": "",
+   "source": "Ulasan Google",
+   "sort": 4
+  }
+ ],
+ "books": [
+  {
+   "id": "book-seed-0",
+   "title": "3G: Gading-Gading Ganesha",
+   "authors": [
+    "Dermawan Wibisono"
+   ],
+   "coverId": "seed-buku-0",
+   "spineColor": "#797769",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-1",
+   "title": "40 Days in Europe",
+   "authors": [
+    "Maulana M. Syuhada"
+   ],
+   "coverId": "seed-buku-1",
+   "spineColor": "#646063",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-2",
+   "title": "50 Mitos Keliru dalam Psikologi",
+   "authors": [
+    "Scott O. Lilienfeld dkk."
+   ],
+   "coverId": "seed-buku-2",
+   "spineColor": "#877776",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-3",
+   "title": "Adu Jotos Lone Ranger dan Tonto di Surga",
+   "authors": [
+    "Sherman Alexie"
+   ],
+   "coverId": "seed-buku-3",
+   "spineColor": "#916957",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-4",
+   "title": "Aku dan Surabaya dan Nakamura",
+   "authors": [
+    "Gerson Poyk"
+   ],
+   "coverId": "seed-buku-4",
+   "spineColor": "#77909b",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-5",
+   "title": "Al-Qur'an, Realitas Sosial dan Limbo Sejarah",
+   "authors": [
+    "Ahmad Syafii Maarif"
+   ],
+   "coverId": "seed-buku-5",
+   "spineColor": "#4c6a74",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-6",
+   "title": "Aleph",
+   "authors": [
+    "Paulo Coelho"
+   ],
+   "coverId": "seed-buku-6",
+   "spineColor": "#458ba0",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-7",
+   "title": "Anak Semua Bangsa",
+   "authors": [
+    "Pramoedya Ananta Toer"
+   ],
+   "coverId": "seed-buku-7",
+   "spineColor": "#91786e",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-8",
+   "title": "Anatomi dan Fisiologi untuk Paramedis",
+   "authors": [
+    "Evelyn C. Pearce"
+   ],
+   "coverId": "seed-buku-8",
+   "spineColor": "#b13c50",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-9",
+   "title": "Antara Anak Dewa dan Anak Monyet",
+   "authors": [
+    "Kahlil Gibran"
+   ],
+   "coverId": "seed-buku-9",
+   "spineColor": "#7a766d",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-10",
+   "title": "Arena Produksi Kultural",
+   "authors": [
+    "Pierre Bourdieu"
+   ],
+   "coverId": "seed-buku-10",
+   "spineColor": "#838386",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-11",
+   "title": "Arketipe",
+   "authors": [
+    "Mutia Husna Avezahra"
+   ],
+   "coverId": "seed-buku-11",
+   "spineColor": "#64676d",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-12",
+   "title": "Arus Balik",
+   "authors": [
+    "Pramoedya Ananta Toer"
+   ],
+   "coverId": "seed-buku-12",
+   "spineColor": "#6a6b6d",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-13",
+   "title": "Bagaimana Menulis Biografi",
+   "authors": [
+    "Ana Nadhya Abrar"
+   ],
+   "coverId": "seed-buku-13",
+   "spineColor": "#873d55",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-14",
+   "title": "Bagaimana Saya Menulis",
+   "authors": [
+    "Bertrand Russell"
+   ],
+   "coverId": "seed-buku-14",
+   "spineColor": "#7e7779",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-15",
+   "title": "Belajar kepada Serigala",
+   "authors": [
+    "Rivaldo Fortier"
+   ],
+   "coverId": "seed-buku-15",
+   "spineColor": "#5e5d66",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-16",
+   "title": "Brain-Based Parenting",
+   "authors": [
+    "dr. Ayuwidia Ekaputri",
+    "M.Sc."
+   ],
+   "coverId": "seed-buku-16",
+   "spineColor": "#59848e",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-17",
+   "title": "Brida",
+   "authors": [
+    "Paulo Coelho"
+   ],
+   "coverId": "seed-buku-17",
+   "spineColor": "#7d7873",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-18",
+   "title": "Budaya Gotong Royong dan Masa Depan Bangsa",
+   "authors": [
+    "Sayidiman Suryohadiprojo"
+   ],
+   "coverId": "seed-buku-18",
+   "spineColor": "#86786b",
+   "onShelf": true
+  },
+  {
+   "id": "book-seed-19",
+   "title": "Buku Latihan Tidur",
+   "authors": [
+    "Joko Pinurbo"
+   ],
+   "coverId": "seed-buku-19",
+   "spineColor": "#716f72",
+   "onShelf": true
+  }
+ ],
+ "day": [
+  {
+   "time": "08.00",
+   "title": "Kopag dulu",
+   "photo": "seed-sore",
+   "text": "Duduk di halaman beratap seng, kursi besi toska, rak pot sukulen."
+  },
+  {
+   "time": "10.00",
+   "title": "Rak di atas pintu",
+   "photo": "seed-ruang",
+   "text": "Masuk, balik badan, ambil buku dari rak panjang di atas pintu."
+  },
+  {
+   "time": "13.00",
+   "title": "Pesan di kasir",
+   "photo": "seed-papan",
+   "text": "Kasir dan dapur terbuka di belakang. Toples kerupuk berjejer."
+  },
+  {
+   "time": "16.00",
+   "title": "Duduk lama",
+   "photo": "seed-kopi",
+   "text": "Wifi kenceng, kopi di cangkir ayam jago, buku dari rak."
+  },
+  {
+   "time": "19.00",
+   "title": "Lampu nyala",
+   "photo": "seed-diskusi",
+   "text": "Diskusi, kelas, panggung terbuka, dan remi."
+  },
+  {
+   "time": "22.00",
+   "title": "Tutup",
+   "photo": "seed-tiang",
+   "text": "Neon box mati jam sepuluh. Besok buka lagi jam delapan."
+  }
+ ]
+}

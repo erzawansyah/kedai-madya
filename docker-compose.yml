@@ -1,0 +1,53 @@
+# Kedai Madya web. Usage: cp .env.example .env, fill it in, then `docker compose up -d --build`.
+# See docs/DEPLOY.md for the full guide (HTTPS, backups, updates).
+name: madya
+
+services:
+  web:
+    build: .
+    image: madya-web:latest
+    env_file: .env
+    environment:
+      # Fixed paths inside the container; they point at the madya-data volume.
+      DATABASE_URL: file:/app/data/madya.db
+      UPLOAD_DIR: /app/data/uploads
+    volumes:
+      - madya-data:/app/data
+    ports:
+      # Only reachable from the server itself; a reverse proxy (Caddy/Nginx) serves HTTPS to the world.
+      - "127.0.0.1:3000:3000"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "node", "/app/docker/healthcheck.mjs"]
+      interval: 30s
+      timeout: 5s
+      start_period: 40s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # Optional: Caddy as reverse proxy with automatic HTTPS (Let's Encrypt).
+  # 1. Uncomment this service and the caddy-* volumes below.
+  # 2. Copy docker/Caddyfile.example to docker/Caddyfile and set your domain.
+  # 3. Remove the `ports` of web above (Caddy reaches it inside the network as web:3000).
+  # caddy:
+  #   image: caddy:2
+  #   restart: unless-stopped
+  #   depends_on:
+  #     - web
+  #   ports:
+  #     - "80:80"
+  #     - "443:443"
+  #     - "443:443/udp"
+  #   volumes:
+  #     - ./docker/Caddyfile:/etc/caddy/Caddyfile:ro
+  #     - caddy-data:/data
+  #     - caddy-config:/config
+
+volumes:
+  madya-data:
+  # caddy-data:
+  # caddy-config:

@@ -1,0 +1,13 @@
+# Copy to docker/Caddyfile and replace the domain. Caddy fetches and renews the TLS certificate itself.
+# Inside docker compose use `web:3000`; with Caddy installed on the host use `127.0.0.1:3000`.
+kedaimadya.example.com {
+	encode zstd gzip
+	# Uploads go through server actions (limit 12 MB in next.config.ts).
+	request_body {
+		max_size 16MB
+	}
+	# flush_interval -1 keeps streamed responses (assistant chat, MCP) unbuffered.
+	reverse_proxy web:3000 {
+		flush_interval -1
+	}
+}
