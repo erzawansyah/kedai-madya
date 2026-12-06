@@ -51,7 +51,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
       </section>
       <section className="band">
         <article className="article">
-          {cover && (
+          {cover && cover.id !== header?.id && (
             <figure className="artcov">
               <Cover media={cover} lazy={false} />
               {cover.aiGenerated ? <figcaption>{AI_NOTE}</figcaption> : cover.credit ? <figcaption>Foto: {cover.credit}</figcaption> : null}

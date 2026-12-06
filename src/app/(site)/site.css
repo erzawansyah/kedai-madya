@@ -1,3 +1,5 @@
+/* <img> carries intrinsic width/height attributes (for layout stability); let CSS aspect-ratio rules win. */
+.madya img{height:auto}
 /* Public site styles, ported from the static site (site/assets/site.css).
  * Every selector is scoped under .madya (the (site) layout wrapper) so nothing leaks into /admin.
  * Generated once by a scoping script, then maintained by hand. */
@@ -442,7 +444,7 @@ html:not(.live) .madya .card:nth-child(even){rotate:.6deg}
 .madya .posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
 .madya .post{display:grid;grid-template-rows:auto 1fr;background:#fff8e4;color:var(--ink);text-decoration:none;-webkit-mask:var(--torn) center/100% 100% no-repeat;mask:var(--torn) center/100% 100% no-repeat;transition:transform .2s}
 .madya .post:hover{transform:translateY(-4px)}
-.madya .post img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.madya .post img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
 .madya .post div{padding:18px 20px 22px;display:grid;gap:8px;align-content:start}
 .madya .post .meta{font-family:var(--font-display),sans-serif;font-weight:800;letter-spacing:.05em;text-transform:uppercase;font-size:15px;color:var(--terra)}
 .madya .post h3{font-size:30px}
@@ -518,7 +520,7 @@ html:not(.live) .madya .card:nth-child(even){rotate:.6deg}
 
 /* AI cover illustrations: always labelled */
 .madya .cov{position:relative;display:block;overflow:hidden}
-.madya .cov img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .35s cubic-bezier(.2,0,0,1)}
+.madya .cov img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;transition:transform .35s cubic-bezier(.2,0,0,1)}
 .madya .post:hover .cov img{transform:scale(1.03)}
 .madya .post.feature .cov{height:100%}
 .madya .post.feature .cov img{height:100%;aspect-ratio:auto;min-height:320px}
