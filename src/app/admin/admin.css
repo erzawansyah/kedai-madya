@@ -9,7 +9,7 @@
 /* sidebar */
 .adm-side{background:var(--ink);color:var(--cream);padding:20px 14px;display:flex;flex-direction:column;gap:18px;position:sticky;top:0;height:100dvh;overflow:auto}
 .adm-brand{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:900;font-size:22px;text-transform:uppercase;text-decoration:none;padding:4px 8px}
-.adm-brand img{width:36px;height:36px;border-radius:50%;background:var(--cream)}
+.adm-brand img{width:40px;height:40px;padding:3px;border-radius:10px;background:var(--accent)}
 .adm-nav{display:flex;flex-direction:column;gap:2px}
 .adm-nav .grp{font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.55;padding:12px 10px 4px}
 .adm-nav a{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:9px;text-decoration:none;min-height:40px;opacity:.88}
@@ -71,6 +71,7 @@ pre.code{background:#1f251a;color:#f3ecd4;border-radius:10px;padding:14px;overfl
 .diff ins{background:#dcefdc;text-decoration:none;padding:0 3px;border-radius:4px}
 /* auth page */
 .adm.auth{grid-template-columns:1fr;min-height:100dvh;display:grid;place-items:center;align-content:center;background:var(--ink);padding:20px;font-family:var(--font-body),system-ui,sans-serif}
+.auth-logo{display:block;width:180px;height:auto;margin:-6px 0 4px -10px}
 .auth .card{width:min(420px,100%);background:var(--cream);color:var(--ink);border:0;padding:28px}
 .auth h1{font-family:var(--font-display);text-transform:uppercase;font-size:32px;font-weight:900;margin:8px 0 4px}
 @media (max-width:860px){

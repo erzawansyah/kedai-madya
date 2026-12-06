@@ -49,7 +49,7 @@ export default async function Home() {
     description: site.description,
     url: base + "/",
     image: base + "/media/seed/halaman.webp",
-    logo: base + "/media/seed/logo.png",
+    logo: base + "/brand/logo-lockup-ink.png",
     telephone: "+" + site.whatsapp,
     address: { "@type": "PostalAddress", streetAddress: site.address, addressLocality: "Kota Batu", addressRegion: "Jawa Timur", addressCountry: "ID" },
     geo: { "@type": "GeoCoordinates", latitude: site.lat, longitude: site.lng },

@@ -15,7 +15,7 @@ function Shell({ children }: { children: React.ReactNode }) {
     <div className="adm auth" style={{ display: "grid", gridTemplateColumns: "1fr" }}>
       <main className="card">
         {/* eslint-disable-next-line @next/next/no-img-element -- same static logo as the login page */}
-        <img src="/media/seed/logo.png" alt="Kedai Madya" width={64} height={64} style={{ borderRadius: "50%" }} />
+        <img className="auth-logo" src="/brand/logo-lockup-ink.png" alt="Kedai Madya" width={1302} height={630} />
         {children}
       </main>
     </div>

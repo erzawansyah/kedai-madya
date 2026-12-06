@@ -14,7 +14,7 @@
 --bg:light-dark(#f7f5ef,#12151a);--ink:light-dark(#17191b,#f1eee6);--soft:light-dark(#5b5d5f,#b9b6ad);
 --card:light-dark(#ffffff,#1c2027);--line:light-dark(#e3dfd4,#2c313a);
 --mustard:#f2b230;--toska:light-dark(#2f9fb3,#45b6c9);--red:light-dark(#c8382f,#ef6a5f);--black:#17191b;
---logo:url("/media/seed/logo.png");--r:18px;--nav:64px}
+--logo:url("/brand/logo-lockup-ink.png");--logo-compact:url("/brand/logo-compact-ink.png");--mark:url("/brand/logo-mark-ink.png");--r:18px;--nav:64px}
 .madya[data-theme=light]{color-scheme:light}
 .madya[data-theme=dark]{color-scheme:dark}
 .madya *{box-sizing:border-box;min-width:0}
@@ -45,7 +45,7 @@ html:has(.madya){scroll-padding-top:var(--nav)}
 /* nav */
 .madya .nav{position:fixed;inset:0 0 auto;z-index:50;height:var(--nav);display:flex;align-items:center;gap:16px;padding:0 max(3vw,16px);color:var(--black);transition:background .3s,color .3s}
 .madya .nav.solid{background:color-mix(in oklab,var(--bg) 92%,transparent);color:var(--ink);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.madya .nav .logo{width:104px;height:44px}
+.madya .nav .logo{height:44px;aspect-ratio:1302/630;-webkit-mask-image:var(--logo-compact);mask-image:var(--logo-compact)}
 .madya .nav ul{display:flex;gap:4px;list-style:none;margin:0 0 0 auto;padding:0}
 .madya .nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;text-decoration:none;font-weight:500}
 .madya .nav ul a:hover{background:color-mix(in oklab,currentColor 10%,transparent)}
@@ -61,7 +61,7 @@ html:has(.madya){scroll-padding-top:var(--nav)}
 .madya #gl.on{opacity:1}
 .madya .hero{position:relative;z-index:2;padding:calc(var(--nav) + 28px) max(5vw,16px) 40px}
 .madya .sign{position:relative;max-width:540px;background:var(--mustard);color:var(--black);border:3px solid var(--black);border-radius:22px;padding:clamp(22px,3vw,34px);box-shadow:8px 8px 0 var(--black)}
-.madya .sign .logo{width:min(300px,70%);aspect-ratio:720/304;margin-bottom:18px}
+.madya .sign .logo{width:min(300px,70%);aspect-ratio:1302/630;margin-bottom:18px}
 .madya .sign h1{font-size:clamp(30px,4.2vw,46px)}
 .madya .sign p{margin-top:14px;font-size:17px;max-width:46ch}
 .madya .sign .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
@@ -263,7 +263,7 @@ html.live .madya .labels{display:block}
 /* footer */
 .madya footer{background:var(--black);color:#f1eee6;padding:56px max(5vw,16px) 96px}
 .madya .foot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
-.madya footer .logo{width:220px;aspect-ratio:720/304;color:#f1eee6}
+.madya footer .logo{width:220px;aspect-ratio:1302/630;color:#f1eee6}
 .madya footer nav{display:flex;flex-wrap:wrap;gap:8px}
 .madya footer nav a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid #f1eee633;text-decoration:none}
 .madya footer nav a:hover{border-color:#f1eee6}
@@ -289,8 +289,8 @@ html.live .madya .labels{display:block}
 .madya h3{font-size:26px;letter-spacing:.01em}
 .madya .nav,.madya .nav.solid{background:var(--olive);color:#fff4d6;border-bottom:0;backdrop-filter:none}
 .madya .nav ul a{font-family:var(--font-display),sans-serif;font-weight:800;font-size:20px;letter-spacing:.03em;text-transform:uppercase;padding:0 10px}
-.madya .nav ul li+li a::before{content:"";width:14px;height:14px;margin-right:12px;background:var(--mustard);-webkit-mask:var(--logo) left/auto 100% no-repeat;mask:var(--logo) left/auto 100% no-repeat;opacity:.9}
-.madya .nav .logo{width:112px;height:46px}
+.madya .nav ul li+li a::before{content:"";width:18px;height:18px;margin-right:12px;background:var(--mustard);-webkit-mask:var(--mark) center/contain no-repeat;mask:var(--mark) center/contain no-repeat;flex:none;opacity:.9}
+.madya .nav .logo{height:48px}
 .madya .status{border:0;background:var(--mustard)}
 .madya .btn{font-family:var(--font-display),sans-serif;font-weight:800;font-size:19px;letter-spacing:.04em;text-transform:uppercase;border-radius:6px;background:var(--toska);color:var(--ink);border:0;box-shadow:0 3px 0 #1d1f22}
 .madya .btn:hover{box-shadow:0 5px 0 #1d1f22}
@@ -373,7 +373,7 @@ html:not(.live) .madya .card:nth-child(even){rotate:.6deg}
 .madya .pc:nth-child(3){transform:translate(30px,0) rotate(5deg)}
 .madya .pc:nth-child(4){transform:translate(90px,14px) rotate(14deg)}
 .madya .pc.logo-card{background:var(--mustard)}
-.madya .pc.logo-card span{width:110px;height:50px;background:#1d1f22;-webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat}
+.madya .pc.logo-card span{width:96px;height:96px;background:#1d1f22;-webkit-mask:var(--mark) center/contain no-repeat;mask:var(--mark) center/contain no-repeat}
 @media(max-width:860px){.madya .remi{grid-template-columns:1fr}.madya .deck{height:300px}}
 .madya #galeri{background:var(--olive)}
 .madya #lokasi{background:var(--mustard)}

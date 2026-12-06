@@ -15,7 +15,7 @@ export default async function PanelLayout({ children }: LayoutProps<"/admin">) {
   return (
     <div className="adm">
       <aside className="adm-side">
-        <Link href="/admin" className="adm-brand"><img src="/media/seed/logo.png" alt="" />Madya</Link>
+        <Link href="/admin" className="adm-brand"><img src="/brand/logo-mark-ink.png" alt="" width={743} height={743} />Madya</Link>
         <SideNav role={user.role} pending={n} />
         <div className="adm-me">
           <span>{user.name} · {user.role === "owner" ? "Pemilik" : "Editor"}</span>

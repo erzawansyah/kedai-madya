@@ -44,7 +44,7 @@ export default async function JelajahPage() {
   return (
     <>
       <JelajahBoot />
-      <img data-asset="logo" src="/media/seed/logo.png" alt="" hidden />
+      <img data-asset="logo" src="/brand/logo-stacked-ink.png" alt="" hidden />
       <section id="hari" aria-label={`Sehari di ${site.name}`}>
         <div className="stage" id="stage">
           <div className="photo-bg" aria-hidden="true" />
