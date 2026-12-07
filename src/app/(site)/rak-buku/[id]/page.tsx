@@ -4,7 +4,7 @@ import { ArrowLeft } from "lucide-react";
 import { getMediaMap, listBooks } from "@/lib/content/read";
 import { getPreviewChangeset } from "@/lib/preview";
 import { pageMeta } from "@/components/site/meta";
-import { AiImage } from "@/components/site/AiBadge";
+import { BookCard, BookCover } from "@/components/site/books";
 
 export const dynamic = "force-dynamic";
 
@@ -67,15 +67,14 @@ export default async function BookPage({ params }: PageProps<"/rak-buku/[id]">) 
       </div>
       <div className="wrap bookd">
         <div className="bookd-cover">
-          {cover ? (
-            <AiImage src={cover.url} alt={`Sampul buku ${book.title}`} ai={cover.aiGenerated} width={cover.width ?? undefined} height={cover.height ?? undefined} />
-          ) : (
-            <span className="book-ph" style={{ background: book.spineColor ?? "#6d4527" }} aria-hidden="true">{book.title}</span>
+          <BookCover book={{ title: book.title, cover: cover?.url ?? null, coverAi: !!cover?.aiGenerated, color: book.spineColor ?? null }} size="large" eager />
+          {cover && (
+            <a className="bookd-zoom" href={cover.url} target="_blank" rel="noopener">Lihat foto sampul</a>
           )}
         </div>
         <div>
           <span className={book.onShelf ? "shelf-chip" : "shelf-chip off"}>{book.onShelf ? "Ada di rak" : "Sedang tidak di rak"}</span>
-          <h1>{book.title}</h1>
+          <h1 className={book.title.length > 60 ? "long" : book.title.length > 32 ? "mid" : undefined}>{book.title}</h1>
           {book.authors.length > 0 && <p className="bookd-by">{book.authors.join(", ")}</p>}
           {book.synopsis ? (
             <div className="bookd-syn">
@@ -108,11 +107,7 @@ export default async function BookPage({ params }: PageProps<"/rak-buku/[id]">) 
               const m = b.coverId ? media.get(b.coverId) : undefined;
               return (
                 <li key={b.id}>
-                  <Link href={`/rak-buku/${encodeURIComponent(b.id)}`}>
-                    {m ? <AiImage src={m.url} alt="" ai={m.aiGenerated} small loading="lazy" width={170} height={255} /> : <span className="book-ph" style={{ background: b.spineColor ?? "#6d4527" }} aria-hidden="true">{b.title}</span>}
-                    <b>{b.title}</b>
-                    {b.authors.length > 0 && <span>{b.authors.join(", ")}</span>}
-                  </Link>
+                  <BookCard book={{ id: b.id, title: b.title, authors: b.authors, cover: m?.url ?? null, coverAi: !!m?.aiGenerated, color: b.spineColor ?? null, onShelf: b.onShelf }} />
                 </li>
               );
             })}

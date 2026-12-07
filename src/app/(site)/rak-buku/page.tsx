@@ -2,7 +2,8 @@ import Link from "next/link";
 import { getMediaMap, listBooks, listPosts } from "@/lib/content/read";
 import { getPreviewChangeset } from "@/lib/preview";
 import { BookShelf, type ShelfBook } from "@/components/site/BookShelf";
-import { BookCatalog, type CatalogBook } from "@/components/site/BookCatalog";
+import { BookCatalog } from "@/components/site/BookCatalog";
+import { readCatalogQuery, type CatalogBook } from "@/components/site/catalog-query";
 import { CountUp } from "@/components/site/CountUp";
 import { PostCard } from "@/components/site/PostCard";
 import { pageMeta } from "@/components/site/meta";
@@ -19,7 +20,8 @@ export const metadata = pageMeta({
 
 const SHELF_MAX = 40;
 
-export default async function RakBukuPage() {
+export default async function RakBukuPage({ searchParams }: PageProps<"/rak-buku">) {
+  const query = readCatalogQuery(await searchParams);
   const cs = await getPreviewChangeset();
   const [books, posts] = await Promise.all([listBooks(cs), listPosts(cs)]);
   const related = posts.filter((p) => p.slug === "rak-buku" || p.slug === "menyampul-buku-gratis");
@@ -33,7 +35,8 @@ export default async function RakBukuPage() {
   const shelf: ShelfBook[] = [...onShelf]
     .sort((a, b) => Number(!!cover(b.coverId)) - Number(!!cover(a.coverId)))
     .slice(0, SHELF_MAX)
-    .map((b) => ({ id: b.id, title: b.title, authors: b.authors.join(", "), cover: cover(b.coverId), coverAi: coverAi(b.coverId), color: b.spineColor ?? null }));
+    .map((b) => ({ id: b.id, title: b.title, authors: b.authors, cover: cover(b.coverId), coverAi: coverAi(b.coverId), color: b.spineColor ?? null, onShelf: b.onShelf }));
+  const genres = [...new Set(books.flatMap((b) => b.genres))].sort((a, b) => a.localeCompare(b, "id"));
   const catalog: CatalogBook[] = books.map((b) => ({
     id: b.id, title: b.title, authors: b.authors, genres: b.genres, year: b.year ?? null, cover: cover(b.coverId), coverAi: coverAi(b.coverId), color: b.spineColor ?? null, onShelf: b.onShelf,
   }));
@@ -78,7 +81,7 @@ export default async function RakBukuPage() {
             <h2>Katalog buku</h2>
             <p>Cari berdasarkan judul atau penulis, atau saring per genre. Semua buku dibaca di tempat.</p>
           </div>
-          {catalog.length ? <BookCatalog books={catalog} /> : <p>Katalog sedang disusun.</p>}
+          {catalog.length ? <BookCatalog books={catalog} query={query} genres={genres} /> : <p>Katalog sedang disusun.</p>}
         </div>
       </section>
       {related.length > 0 && (

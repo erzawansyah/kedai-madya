@@ -6,7 +6,7 @@
  * (`gdrive_id`, no cover URL), ISBN is split into `isbn_10` / `isbn_13`, `jumlah_halaman` is a string,
  * and `metadata_tambahan` is an object of optional fields (format, kota_terbit, subkategori, ...),
  * not a list. `rowToBook` maps one row and is pure, so it can be checked without a database. */
-import { eq } from "drizzle-orm";
+import { eq, isNull } from "drizzle-orm";
 import { db, schema as s } from "../db/client";
 import { CONTENT } from "./content/registry";
 
@@ -119,6 +119,26 @@ async function pool<T>(items: T[], n: number, fn: (item: T) => Promise<void>) {
   }));
 }
 
+const norm = (v: string) => v.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[\u2018\u2019`]/g, "'").replace(/\s+/g, " ").trim();
+
+/** True when `full` is `short`, or `short` followed by a subtitle ("Arketipe: ..." or "Arketipe (...)"). */
+export function sameTitle(short: string, full: string) {
+  const a = norm(short), b = norm(full);
+  return a === b || (b.startsWith(a) && /^\s*[:(\u2013\u2014-]/.test(b.slice(a.length)));
+}
+
+/** A seeded book (no sourceId) that stands for this one: same title, or the same title without the
+ *  subtitle, and the same first author when both list one. */
+async function findPlaceholder(title: string, authors: string[]) {
+  const seeds = await db.select().from(s.books).where(isNull(s.books.sourceId));
+  const first = authors[0] ? norm(authors[0]) : null;
+  return seeds.find((b) => {
+    if (!sameTitle(b.title, title) && !sameTitle(title, b.title)) return false;
+    const theirs = b.authors[0] ? norm(b.authors[0]) : null;
+    return !first || !theirs || first === theirs;
+  });
+}
+
 export async function fetchSupabaseBooks(): Promise<SupabaseBookRow[]> {
   const url = process.env.SUPABASE_URL?.replace(/\/$/, "");
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY ?? process.env.SUPABASE_PUBLISHABLE_KEY;
@@ -148,9 +168,9 @@ export async function importBooksFromSupabase(opts: { saveCoverFromUrl: (url: st
       const data = rowToBook(r);
       const existing = (await db.select().from(s.books).where(eq(s.books.sourceId, data.sourceId)).limit(1))[0];
       if (existing && !opts.updateExisting) { rep.skipped++; return; }
-      // A seeded placeholder with the same title (no sourceId) is replaced instead of duplicated.
-      const dup = existing ? undefined : (await db.select().from(s.books).where(eq(s.books.title, data.title)).limit(1))[0];
-      const target = existing ?? (dup && !dup.sourceId ? dup : undefined);
+      // A seeded placeholder (no sourceId) for the same book is replaced instead of duplicated.
+      const dup = existing ? undefined : await findPlaceholder(data.title, data.authors);
+      const target = existing ?? dup;
       let coverId = target?.coverId ?? null;
       const coverUrl = coverUrlOf(r);
       // Download only when the book has no cover yet, or when replacing a seeded placeholder (its cover is a stand-in).

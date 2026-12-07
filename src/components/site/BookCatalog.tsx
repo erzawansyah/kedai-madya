@@ -1,119 +1,92 @@
-"use client";
-
 import Link from "next/link";
-import { useDeferredValue, useMemo, useState } from "react";
-import { Search } from "lucide-react";
-import { AiImage } from "./AiBadge";
+import { ChevronLeft, ChevronRight } from "lucide-react";
+import { BookCard } from "./books";
+import { CatalogFilters } from "./CatalogFilters";
+import { CATALOG_PAGE, catalogHref, filterCatalog, type CatalogQuery } from "./catalog-query";
 
-export type CatalogBook = {
-  id: string;
-  title: string;
-  authors: string[];
-  genres: string[];
-  year: number | null;
-  cover: string | null;
-  /** cover is an AI illustration */
-  coverAi: boolean;
-  color: string | null;
-  onShelf: boolean;
-};
+export type { CatalogBook } from "./catalog-query";
+import type { CatalogBook } from "./catalog-query";
 
-const PAGE = 48;
-const norm = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+/** Page numbers to show: first, last, and a window around the current page, with gaps as null. */
+function pageList(cur: number, last: number): (number | null)[] {
+  const keep = new Set([1, last, cur - 1, cur, cur + 1].filter((n) => n >= 1 && n <= last));
+  const out: (number | null)[] = [];
+  let prev = 0;
+  for (const n of [...keep].sort((a, b) => a - b)) {
+    if (n - prev === 2) out.push(n - 1);
+    else if (n - prev > 2) out.push(null);
+    out.push(n);
+    prev = n;
+  }
+  return out;
+}
 
-/** Client-side catalogue: title/author search, genre filter, "on the shelf" toggle, paged cover grid. */
-export function BookCatalog({ books }: { books: CatalogBook[] }) {
-  const [q, setQ] = useState("");
-  const [genre, setGenre] = useState("");
-  const [shelfOnly, setShelfOnly] = useState(false);
-  const [limit, setLimit] = useState(PAGE);
-  const dq = useDeferredValue(q);
+function Pagination({ q, page, last }: { q: CatalogQuery; page: number; last: number }) {
+  if (last <= 1) return null;
+  return (
+    <nav className="pager" aria-label="Halaman katalog">
+      {page > 1 ? (
+        <Link className="pager-step" href={catalogHref(q, page - 1)} rel="prev">
+          <ChevronLeft aria-hidden="true" />
+          <span>Sebelumnya</span>
+        </Link>
+      ) : (
+        <span className="pager-step" aria-disabled="true"><ChevronLeft aria-hidden="true" /><span>Sebelumnya</span></span>
+      )}
+      <ol>
+        {pageList(page, last).map((n, i) =>
+          n === null ? (
+            <li key={`gap${i}`} className="gap" aria-hidden="true">…</li>
+          ) : (
+            <li key={n}>
+              <Link href={catalogHref(q, n)} aria-current={n === page ? "page" : undefined} aria-label={`Halaman ${n}`}>
+                {n}
+              </Link>
+            </li>
+          ),
+        )}
+      </ol>
+      {page < last ? (
+        <Link className="pager-step" href={catalogHref(q, page + 1)} rel="next">
+          <span>Berikutnya</span>
+          <ChevronRight aria-hidden="true" />
+        </Link>
+      ) : (
+        <span className="pager-step" aria-disabled="true"><span>Berikutnya</span><ChevronRight aria-hidden="true" /></span>
+      )}
+    </nav>
+  );
+}
 
-  const index = useMemo(() => books.map((b) => ({ b, text: norm(`${b.title} ${b.authors.join(" ")}`) })), [books]);
-  const genres = useMemo(() => [...new Set(books.flatMap((b) => b.genres))].sort((a, b) => a.localeCompare(b, "id")), [books]);
-
-  const list = useMemo(() => {
-    const words = norm(dq).split(/\s+/).filter(Boolean);
-    return index
-      .filter(({ b, text }) => (!genre || b.genres.includes(genre)) && (!shelfOnly || b.onShelf) && words.every((w) => text.includes(w)))
-      .map(({ b }) => b);
-  }, [index, dq, genre, shelfOnly]);
-
-  const shown = list.slice(0, limit);
+/** Server-rendered catalogue page: filters (client, they only change the URL), count, grid, pager. */
+export function BookCatalog({ books, query, genres }: { books: CatalogBook[]; query: CatalogQuery; genres: string[] }) {
+  const found = filterCatalog(books, query);
+  const last = Math.max(1, Math.ceil(found.length / CATALOG_PAGE));
+  const page = Math.min(query.hal, last);
+  const shown = found.slice((page - 1) * CATALOG_PAGE, page * CATALOG_PAGE);
+  const filtered = !!(query.cari || query.genre || query.rak);
+  const from = (page - 1) * CATALOG_PAGE + 1;
 
   return (
     <div className="catalog">
-      <form className="cat-tools" role="search" onSubmit={(e) => e.preventDefault()}>
-        <label className="cat-search">
-          <span className="sr">Cari judul atau penulis</span>
-          <Search aria-hidden="true" />
-          <input
-            type="search"
-            placeholder="Cari judul atau penulis"
-            value={q}
-            onChange={(e) => {
-              setQ(e.target.value);
-              setLimit(PAGE);
-            }}
-          />
-        </label>
-        {genres.length > 0 && (
-          <label className="cat-genre">
-            <span className="sr">Saring genre</span>
-            <select
-              value={genre}
-              onChange={(e) => {
-                setGenre(e.target.value);
-                setLimit(PAGE);
-              }}
-            >
-              <option value="">Semua genre</option>
-              {genres.map((g) => <option key={g} value={g}>{g}</option>)}
-            </select>
-          </label>
-        )}
-        <label className="cat-check">
-          <input
-            type="checkbox"
-            checked={shelfOnly}
-            onChange={(e) => {
-              setShelfOnly(e.target.checked);
-              setLimit(PAGE);
-            }}
-          />
-          Hanya yang ada di rak
-        </label>
-      </form>
+      <CatalogFilters query={query} genres={genres} />
       <p className="cat-count" aria-live="polite">
-        {list.length === books.length ? `${books.length} judul` : `${list.length} dari ${books.length} judul`}
+        {filtered ? `${found.length} dari ${books.length} judul` : `${books.length} judul`}
+        {last > 1 && <span> · halaman {page} dari {last} ({from}–{from + shown.length - 1})</span>}
       </p>
       {shown.length ? (
         <ul className="cat-grid">
           {shown.map((b) => (
-            <li key={b.id}>
-              <Link href={`/rak-buku/${encodeURIComponent(b.id)}`}>
-                {b.cover ? (
-                  <AiImage src={b.cover} alt="" ai={b.coverAi} small loading="lazy" width={170} height={255} />
-                ) : (
-                  <span className="book-ph" style={{ background: b.color ?? "#6d4527" }} aria-hidden="true">{b.title}</span>
-                )}
-                <b>{b.title}</b>
-                {b.authors.length > 0 && <span>{b.authors.join(", ")}</span>}
-                {!b.onShelf && <em>Sedang tidak di rak</em>}
-              </Link>
-            </li>
+            <li key={b.id}><BookCard book={b} /></li>
           ))}
         </ul>
       ) : (
-        <p className="cat-empty">Belum ketemu. Coba kata lain, atau tanya langsung ke yang jaga kedai.</p>
-      )}
-      {list.length > shown.length && (
-        <div className="endcta">
-          <button type="button" className="btn" onClick={() => setLimit((l) => l + PAGE)}>
-            Tampilkan lagi ({list.length - shown.length} judul)
-          </button>
+        <div className="cat-empty">
+          <p>Belum ketemu. Coba kata lain, atau tanya langsung ke yang jaga kedai.</p>
+          {filtered && <Link className="btn ghost" href="/rak-buku#katalog">Tampilkan semua buku</Link>}
         </div>
       )}
+      <Pagination q={query} page={page} last={last} />
     </div>
   );
 }

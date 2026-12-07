@@ -1,16 +1,15 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import type { Swiper as SwiperType } from "swiper";
 import { A11y, FreeMode, Keyboard } from "swiper/modules";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { AiImage } from "./AiBadge";
+import { BookCard, type CardBook } from "./books";
 import "swiper/css";
 import "swiper/css/free-mode";
 
-export type ShelfBook = { id: string; title: string; authors: string; cover: string | null; coverAi: boolean; color: string | null };
+export type ShelfBook = CardBook;
 
 /** Horizontal shelf of covers (Swiper free mode) with prev/next buttons. */
 export function BookShelf({ books, extra }: { books: ShelfBook[]; extra?: React.ReactNode }) {
@@ -37,15 +36,7 @@ export function BookShelf({ books, extra }: { books: ShelfBook[]; extra?: React.
         >
           {books.map((b) => (
             <SwiperSlide key={b.id} className="book">
-              <Link href={`/rak-buku/${encodeURIComponent(b.id)}`} className="book-link">
-                {b.cover ? (
-                  <AiImage src={b.cover} alt={`Sampul buku ${b.title}`} ai={b.coverAi} small loading="lazy" width={170} height={255} />
-                ) : (
-                  <span className="book-ph" style={{ background: b.color ?? "#6d4527" }} aria-hidden="true">{b.title}</span>
-                )}
-                <b>{b.title}</b>
-                {b.authors && <span>{b.authors}</span>}
-              </Link>
+              <BookCard book={b} />
             </SwiperSlide>
           ))}
         </Swiper>
