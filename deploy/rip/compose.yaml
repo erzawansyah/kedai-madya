@@ -1,0 +1,60 @@
+# Stack KEDAI MADYA di rip. Dikelola lewat Dockge (http://100.72.145.107:5001).
+# Sumber file ini: repo erzawansyah/kedai-madya, deploy/rip/compose.yaml.
+# Salinan di /opt/stacks/kedai-madya/compose.yaml yang dipakai Docker. Kalau file di repo berubah,
+# salin ulang dengan tangan (auto-update.sh hanya mengingatkan di log, tidak menyalin sendiri).
+#
+#   web   Next.js: situs publik (/), dashboard (/admin), MCP (/api/mcp). Kode: ./src (git clone repo).
+#         Uji lewat Tailscale: http://100.72.145.107:8110
+#
+# Data (database SQLite + foto upload + state agent) ada di volume kedai-madya_data. Itu yang di-backup.
+#
+# UPDATE KODE: auto-update.sh (cron budi tiap 5 menit) membangun ulang dari GitHub saat ada commit baru.
+#   Manual: /opt/stacks/kedai-madya/update.sh   (sebagai budi)
+#   Tombol Update/Deploy di Dockge TIDAK menarik kode baru dari GitHub.
+#
+# PUBLIK: lewat stack "cloudflared" (satu tunnel untuk seluruh rip). Service web ikut jaringan
+# "tunnel" dengan alias kedai-madya. Di dashboard Cloudflare: <domain> -> HTTP kedai-madya:3000
+
+name: kedai-madya
+services:
+  web:
+    build:
+      context: ./src
+    image: kedai-madya-web:latest
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      # Path tetap di dalam container, menunjuk ke volume data.
+      DATABASE_URL: file:/app/data/madya.db
+      UPLOAD_DIR: /app/data/uploads
+    volumes:
+      - data:/app/data
+    ports:
+      # Hanya lewat Tailscale. Publik lewat tunnel (tanpa port).
+      - 100.72.145.107:8110:3000
+    # RAM rip cuma 3,2 GB dan dipakai bersama stack lain.
+    mem_limit: 768m
+    healthcheck:
+      test: ["CMD", "node", "/app/docker/healthcheck.mjs"]
+      interval: 30s
+      timeout: 5s
+      start_period: 40s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      default: null
+      tunnel:
+        aliases:
+          - kedai-madya
+
+volumes:
+  data:
+    name: kedai-madya_data
+
+networks:
+  tunnel:
+    external: true

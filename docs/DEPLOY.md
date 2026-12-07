@@ -1,6 +1,7 @@
 # Deploy Kedai Madya ke server sendiri
 
 Panduan ini untuk menjalankan situs Kedai Madya di server milik sendiri (VPS atau mini PC) memakai Docker.
+Untuk server `rip` (homeserver pemilik, di belakang Cloudflare Tunnel), pakai panduan khusus [DEPLOY-RIP.md](DEPLOY-RIP.md) dan file di `deploy/rip/`.
 Semua data (database SQLite dan gambar upload) tersimpan di satu Docker volume, `madya-data`.
 
 Ringkasnya:
