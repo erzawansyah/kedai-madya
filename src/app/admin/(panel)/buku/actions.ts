@@ -47,8 +47,8 @@ export async function importFromSupabase(_: ImportState, fd: FormData): Promise<
       saveCoverFromUrl: async (url, alt) => (await saveMediaFromUrl(url, { alt })).id,
       updateExisting: reader(fd).bool("updateExisting"),
     });
-    const skipped = Math.max(0, rep.fetched - rep.created - rep.updated - rep.errors.length);
-    return { ok: `Impor selesai: ${rep.created} buku baru, ${rep.updated} diperbarui.`, at: Date.now(), report: { source: "supabase", ...rep, skipped, errors: rep.errors.slice(0, 50) } };
+    const more = rep.errors.length > 50 ? [`...dan ${rep.errors.length - 50} catatan lain.`] : [];
+    return { ok: `Impor selesai: ${rep.created} buku baru, ${rep.updated} diperbarui, ${rep.skipped} sudah ada.`, at: Date.now(), report: { source: "supabase", ...rep, errors: [...rep.errors.slice(0, 50), ...more] } };
   } catch (e) { return toState(e); }
 }
 
