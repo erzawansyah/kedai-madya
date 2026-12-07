@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useLayoutEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
@@ -57,6 +57,15 @@ function canUseWebGL() {
 }
 
 export function JelajahBoot() {
+  const lenisRef = useRef<Lenis | null>(null);
+  // Leaving the page: stop smooth scrolling in the navigation commit. Passive-effect cleanups are
+  // deferred until the page view transition finishes (~0.4s), and a still-easing Lenis would keep
+  // scrolling the next page away from the top that Next just scrolled to.
+  useLayoutEffect(() => () => {
+    lenisRef.current?.stop();
+    document.documentElement.classList.remove("live");
+  }, []);
+
   useEffect(() => {
     const root = document.documentElement;
     const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -80,6 +89,7 @@ export function JelajahBoot() {
     root.classList.add("live");
 
     const lenis = new Lenis({ lerp: 0.1, smoothWheel: true });
+    lenisRef.current = lenis;
     lenis.on("scroll", (e: Lenis) => {
       ScrollTrigger.update();
       M.energy = Math.min(1, M.energy + Math.abs(e.velocity) * 0.004);
@@ -198,6 +208,7 @@ export function JelajahBoot() {
       gsap.ticker.remove(tick);
       gsap.ticker.lagSmoothing(500, 33);
       lenis.destroy();
+      lenisRef.current = null;
       script.remove();
       root.classList.remove("live");
       history.scrollRestoration = prevRestore;

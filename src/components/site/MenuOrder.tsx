@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { MessageCircle, Minus, NotebookPen, Plus } from "lucide-react";
 import { WA_HELLO, rupiah, waDisplay, waLink } from "./format";
 import { resetWa, setWa } from "./wa-store";
@@ -95,7 +95,9 @@ export function MenuOrder({ menu, whatsapp, hours, side }: { menu: MenuCat[]; wh
   useEffect(() => {
     setWa({ href, count });
   }, [href, count]);
-  useEffect(() => () => resetWa(), []);
+  // Layout-effect cleanup runs in the navigation commit. A passive cleanup would wait until the
+  // page view transition finishes, leaving the WA button on the next page with this order for ~0.4s.
+  useLayoutEffect(() => () => resetWa(), []);
 
   // Hide the floating button while the tray itself is on screen (desktop layout only).
   useEffect(() => {

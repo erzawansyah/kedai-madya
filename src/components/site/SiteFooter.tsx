@@ -8,7 +8,7 @@ import { instagramUrl, threadsUrl, waDisplay, waLink } from "./format";
 export function SiteFooter({ settings }: { settings: Settings }) {
   const { site, links } = settings;
   return (
-    <footer>
+    <footer style={{ viewTransitionName: "site-footer" }}>
       <div className="wrap">
         <div className="foot">
           <div>

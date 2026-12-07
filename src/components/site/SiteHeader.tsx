@@ -44,7 +44,7 @@ export function SiteHeader({ hours, name }: { hours: Hours; name: string }) {
 
   return (
     <>
-      <header className="nav solid" id="nav">
+      <header className="nav solid" id="nav" style={{ viewTransitionName: "site-header" }}>
         <Link href="/" aria-label={`${name}, beranda`}>
           <span className="logo" aria-hidden="true" />
         </Link>

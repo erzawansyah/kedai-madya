@@ -12,6 +12,7 @@ export function WaFloat({ defaultHref }: { defaultHref: string }) {
     <a
       className={cls}
       id="wa"
+      style={{ viewTransitionName: "site-wa" }}
       href={href ?? defaultHref}
       target="_blank"
       rel="noopener"

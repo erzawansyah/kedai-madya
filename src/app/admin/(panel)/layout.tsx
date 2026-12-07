@@ -4,6 +4,7 @@ import { db, schema as s } from "@/db";
 import { requireUser } from "@/lib/auth";
 import { SideNav } from "@/components/admin/SideNav";
 import { logout } from "../actions";
+import { PageTransition } from "@/components/PageTransition";
 import "../admin.css";
 
 export const dynamic = "force-dynamic";
@@ -14,7 +15,7 @@ export default async function PanelLayout({ children }: LayoutProps<"/admin">) {
   const [{ n }] = await db.select({ n: count() }).from(s.changesets).where(eq(s.changesets.status, "open"));
   return (
     <div className="adm">
-      <aside className="adm-side">
+      <aside className="adm-side" style={{ viewTransitionName: "adm-side" }}>
         <Link href="/admin" className="adm-brand"><img src="/brand/logo-mark-ink.png" alt="" width={743} height={743} />Madya</Link>
         <SideNav role={user.role} pending={n} />
         <div className="adm-me">
@@ -23,7 +24,7 @@ export default async function PanelLayout({ children }: LayoutProps<"/admin">) {
           <form action={logout}><button type="submit">Keluar</button></form>
         </div>
       </aside>
-      <main className="adm-main" id="isi">{children}</main>
+      <main className="adm-main" id="isi"><PageTransition kind="admin">{children}</PageTransition></main>
     </div>
   );
 }

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Big_Shoulders, Jost, Kalam } from "next/font/google";
 import { getSettings } from "@/lib/content/read";
 import "./globals.css";
+import "./transitions.css";
 
 // Brand fonts, exposed as CSS variables for both the public site and the dashboard.
 const display = Big_Shoulders({ subsets: ["latin"], weight: ["700", "800", "900"], variable: "--font-display" });
@@ -15,7 +16,6 @@ export async function generateMetadata(): Promise<Metadata> {
     metadataBase: new URL(base),
     title: { default: `${st.site.name} · ${st.site.tagline}`, template: `%s · ${st.site.name}` },
     description: st.site.description,
-    icons: { icon: "/media/seed/mug.png" },
   };
 }
 
